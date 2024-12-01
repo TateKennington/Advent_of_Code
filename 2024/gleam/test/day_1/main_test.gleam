@@ -1,11 +1,13 @@
-import day_1/main.{solve}
+import day_1/main.{solve_part_1, solve_part_2}
 import gleeunit/should
 import simplifile
 
-pub fn day1_small_test() {
-  let assert Ok(input) = simplifile.read("./test/day_1/small.in.txt")
-  let assert Ok(output) = simplifile.read("./test/day_1/small.out.txt")
+pub fn day1_test() {
+  let assert Ok(input) = simplifile.read("./test/day_1/in.txt")
 
-  solve(input)
-  |> should.equal(output)
+  solve_part_1(input)
+  |> should.equal(11)
+
+  solve_part_2(input)
+  |> should.equal(31)
 }
