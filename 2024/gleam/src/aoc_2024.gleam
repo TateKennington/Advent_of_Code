@@ -1,6 +1,7 @@
 import gleam/int
 import gleam/io
 import gleam/list
+import gleam/regexp
 import gleam/string
 
 pub fn main() {
@@ -20,6 +21,14 @@ pub fn get_parts(line) {
 }
 
 pub fn get_number_parts(line) {
-  get_parts(line)
+  let assert Ok(regex) = regexp.from_string("([^0-9\\-.])+")
+  regexp.split(regex, line)
   |> list.filter_map(int.parse)
+}
+
+pub fn get_float_parts(line) {
+  let assert Ok(regex) = regexp.from_string("([^0-9\\-.])+")
+  regexp.split(regex, line)
+  |> list.filter_map(int.parse)
+  |> list.map(int.to_float)
 }
