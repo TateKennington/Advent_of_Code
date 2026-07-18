@@ -1,0 +1,3 @@
+(executable
+  (name main)
+  (libraries aoc core core_bench))
