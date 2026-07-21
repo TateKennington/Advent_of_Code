@@ -1,0 +1,38 @@
+x y z
+x z y
+y x z
+y z x
+z x y
+z y x
+
+x < y
+True
+x y z
+x z y
+z x y
+
+x < z
+True
+x y z
+x z y
+
+x Min(y, z) Max(y, z)
+
+False
+z x y
+
+===================
+
+False
+y x z
+y z x
+z y x
+
+y < z
+True
+
+y min(x, z) max(x, y)
+
+False
+
+z y x
