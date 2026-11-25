@@ -1,0 +1,24 @@
+# Puzzle inputs and examples. Advent of Code asks that these aren't redistributed.
+in
+in.*
+in2.*
+*.in
+*.test
+input.txt
+input-*.txt
+small.*.txt
+2020/rust/Day 19/src/*.pest
+
+# Build output
+target/
+_build/
+build/
+*.o
+*.hi
+*.exe
+*.beam
+erl_crash.dump
+
+# Nix
+result
+.direnv/
