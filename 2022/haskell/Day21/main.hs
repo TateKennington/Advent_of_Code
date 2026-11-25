@@ -2,7 +2,6 @@ import Data.Function
 import Data.List (findIndex)
 import qualified Data.Map as M
 import System.IO
-import System.Win32 (COORD (x))
 
 data Monkey = Op String String String | Value Int deriving (Show)
 
