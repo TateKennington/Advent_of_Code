@@ -25,8 +25,8 @@
           go = with pkgs; [ go gopls ];
           rust = with pkgs; [ cargo rustc rustfmt clippy rust-analyzer ];
           haskell = with pkgs; [ ghc haskell-language-server ];
-          elixir = with pkgs; [ elixir ];
-          gleam = with pkgs; [ gleam erlang rebar3 ];
+          elixir = with pkgs.beamPackages; [ elixir ];
+          gleam = [ pkgs.gleam ] ++ (with pkgs.beamPackages; [ erlang rebar3 ]);
           picat = with pkgs; [ picat ];
         };
       in {
