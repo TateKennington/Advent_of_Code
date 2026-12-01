@@ -28,7 +28,7 @@
           elixir = with pkgs.beamPackages; [ elixir ];
           gleam = [ pkgs.gleam ] ++ (with pkgs.beamPackages; [ erlang rebar3 ]);
           picat = with pkgs; [ picat ];
-					python = with pkgs; [ python3 ];
+          python = with pkgs; [ python3 ];
         };
       in {
         devShells =
