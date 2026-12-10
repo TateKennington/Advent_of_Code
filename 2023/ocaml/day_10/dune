@@ -1,0 +1,4 @@
+(executable
+ (public_name day_10)
+ (name main)
+ (libraries core stdio str aoc))
