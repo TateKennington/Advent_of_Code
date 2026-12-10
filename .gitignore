@@ -6,7 +6,9 @@ in2.*
 *.test
 input.txt
 input-*.txt
+input.*.txt
 small.*.txt
+scratch
 2020/rust/Day 19/src/*.pest
 
 # Build output
